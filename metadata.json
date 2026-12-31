@@ -1,0 +1,6 @@
+{
+  "name": "CueDeck",
+  "description": "High-density desktop management console for cleaning, normalizing, and syncing YouTube Music libraries with staged dry-run diffs, OMV-to-ATV matching, likes separation, advanced playlist tools, and ytmusicapi live sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
